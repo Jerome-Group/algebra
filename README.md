@@ -94,7 +94,7 @@ then runs four browser shards against that uploaded production artifact. Its req
 See `docs/overhaul-plan.json` and `docs/research/`.
 
 The retained `scripts/install-ci.sh` and `scripts/build-verified.sh` wrappers target the Linux Sites environment.
-The commands above work directly on the MacBook Pro. See `MAP.md` for the source layout.
+The commands above work directly on the MacBook Pro. See [learning and account behavior](docs/learning-and-account-behavior.md).
 
 ## Source and rights
 

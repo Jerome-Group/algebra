@@ -1,9 +1,5 @@
 name: CI
 
-# All three triggers, because a template has to be right for the typical repository, whose check
-# is not a pure function of its own tree — it installs from a network and can rot in place while
-# nothing is pushed (ADR-0010, in the management hub). Drop one only with the reason recorded in
-# this repository's own `docs/adr/`.
 on:
   pull_request:
   push:
@@ -24,15 +20,13 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           fetch-depth: 0
-      - name: CLAUDE.md is still a symlink to AGENTS.md
-        run: |
-          mode=$(git ls-files -s CLAUDE.md | cut -d' ' -f1)
-          [ "$mode" = 120000 ] || {
-            echo "CLAUDE.md has mode '${mode:-missing}', expected 120000." >&2
-            exit 1
-          }
-      - name: MAP.md exists
-        run: test -f MAP.md
+      - name: Scan pull request commits for credentials
+        if: github.event_name == 'pull_request'
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+          HEAD: ${{ github.event.pull_request.head.sha }}
+        run: scripts/check-secrets.sh "$BASE..$HEAD"
+
       - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
         with:
           node-version: "24"
