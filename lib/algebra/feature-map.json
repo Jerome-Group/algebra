@@ -67,43 +67,27 @@
     },
     {
       "file": "AGENTS.md",
-      "sha256": "a6a7ed85847b8563c85890b24708a6a387e598f81ecb3e0f28ce5a7576bbdb0a"
-    },
-    {
-      "file": "CLAUDE.md",
-      "sha256": "a54ff182c7e8acf56acfd6e4b9c3ff41e2c41a31c9b211b2deb9df75d9a478f9"
+      "sha256": "e568f208dd5ac9f7f0065f6561eb333ddb33aa9abbbc025ef7baf44a6ff089d6"
     },
     {
       "file": "CODE_OF_CONDUCT.md",
       "sha256": "2fd08a98026c87a4cb01f4228230a57700e6106494782d97c7161b65157d4279"
     },
     {
-      "file": "CODING_STANDARDS.md",
-      "sha256": "31036016e705916311e9874f199450f56ea9ee2cc088d992477bbfcd4e9e1155"
-    },
-    {
-      "file": "CONTEXT.md",
-      "sha256": "db75da2ddcd4595d0a874e226f12da1c0d45a710b3b602556607533665b066bb"
-    },
-    {
       "file": "CONTRIBUTING.md",
-      "sha256": "8a4019d9f0b76f53359f7e0d68d48f17ba34a1a98cab13400b18ac767ee018d8"
+      "sha256": "da83e31eb483f42b49224b6ae8c21ee86fb8cab308e7bdfe99502682f10b11a9"
     },
     {
       "file": "GOVERNANCE.md",
-      "sha256": "daa7f8ca10fb9db0ae5611867899ddf86699d41571e07d00f2ecc8c4afc2edb5"
+      "sha256": "8cd863438e30a718a33294b8bdb6a1ee89891410654bb1a3b638f9fcda2c8193"
     },
     {
       "file": "LICENSE",
       "sha256": "58755b8e71337177b1dfe00e0fe5d502ca8263743613816f6645c23767a6584e"
     },
     {
-      "file": "MAP.md",
-      "sha256": "e3c0aa3a462e6b1dc352e68b19bbb21b23dd681bee266ec3bc01e30b82774055"
-    },
-    {
       "file": "README.md",
-      "sha256": "0bfaf010e9194f6d59dae45b5b7f511a71fc22cac0611624e7010ed8ae31a4ca"
+      "sha256": "6e837760462ee4d9737fa35337129646e086bf4113e9ca26c59586fb0ad24313"
     },
     {
       "file": "SECURITY.md",
@@ -111,7 +95,7 @@
     },
     {
       "file": "SUPPORT.md",
-      "sha256": "48a76d2b4028c23cda6832e81c960e6becd567e98cf8168268a946df6dc64460"
+      "sha256": "c7fd4d06ec04290022c0505d1dffca3dbae2ede28c541d7493f5e29e967940ed"
     },
     {
       "file": "app/algebra.css",
@@ -750,82 +734,6 @@
       "sha256": "9dc9e914de7790ac3360b97b341a8cd9f0969183ea3b08d39478687afde94897"
     },
     {
-      "file": "docs/adr/0001-decisions-are-recorded-as-adrs.md",
-      "sha256": "e5f41aa40077a3dd5e603027376677edd04821300224824411b0d25ff09b4340"
-    },
-    {
-      "file": "docs/adr/0002-publish-owned-learning-source-under-mit.md",
-      "sha256": "3c95dd2c92905cc69e3a6751f93cea15d8a61b3177bc76778495686284733be3"
-    },
-    {
-      "file": "docs/adr/0003-baseline-lint-debt-while-importing-existing-source.md",
-      "sha256": "d6a15da510a7e0458e44cdce4da9a79db7b254f9baa3512d5e2b5a4aa5c9a7e4"
-    },
-    {
-      "file": "docs/adr/0004-organise-learning-around-connected-mathematical-concepts.md",
-      "sha256": "5e3b74982c652013988ad5ff467d6d679bd9393757a1b989766960a03cebb3c5"
-    },
-    {
-      "file": "docs/adr/0005-teach-existing-concepts-with-preserved-evidence.md",
-      "sha256": "8ca395aa0889702912789e4c4176c7d30cc831146eb204d0519588082a15abe0"
-    },
-    {
-      "file": "docs/adr/0006-bound-glob-recursion-with-a-pinned-fork.md",
-      "sha256": "cc5956c75d2d5947088488475dd69d719e4955376e7247c4dc04cf33dda0a5a7"
-    },
-    {
-      "file": "docs/adr/0007-scope-learning-map-away-from-forge-metadata.md",
-      "sha256": "6f99f8200caf286af980933dc5661da4b522c5d9903a154f07fdc906a05af536"
-    },
-    {
-      "file": "docs/adr/0008-keep-account-learning-state-in-one-revisioned-record.md",
-      "sha256": "275bf2a5bd6156ed076277390ce0a9c1b85be0e4aa819aa4b58bf65a0348232a"
-    },
-    {
-      "file": "docs/adr/0009-address-unit-capstones-with-durable-fragments.md",
-      "sha256": "526475c688a65c2fbe469327d04bd15100a37eb1941b7f2ade6902f06e5bf4f8"
-    },
-    {
-      "file": "docs/adr/0010-scope-the-legacy-loader-esbuild-override.md",
-      "sha256": "9857134d05a866149cb8163601f28c9492b44a0b164122dee37e1f18ab6b7963"
-    },
-    {
-      "file": "docs/adr/0011-review-ureca-teaching-with-private-source-reconciliation.md",
-      "sha256": "66c0034e90cd829f4ebc7ed2887f86c2bde1e1a231d5e030c61d4d12e190d9b6"
-    },
-    {
-      "file": "docs/adr/0012-keep-argument-writing-separate-from-learning-progress.md",
-      "sha256": "e7fdc6949448ac1e74a648c8fc6a7305f346f0ee30225964f1ca93e2de8dae72"
-    },
-    {
-      "file": "docs/agents/acceptance-criteria.md",
-      "sha256": "35199255df1658038e66e122845ef6248ae713c91914483ebf6ceb9084e651c3"
-    },
-    {
-      "file": "docs/agents/dependencies.md",
-      "sha256": "67fdc94b3adf24aba7ad3bd1d4ed257ec4aad07af3e04d9d90c72bdc75ab8011"
-    },
-    {
-      "file": "docs/agents/domain.md",
-      "sha256": "f28d9074027475fa39c73faef4b4fc808ba4f4512dcabc3e62abe38bb5d654d8"
-    },
-    {
-      "file": "docs/agents/issue-tracker.md",
-      "sha256": "f0c574d759b29712993332ac6a68f7833c4bde256a85ec8edac87f38996d477f"
-    },
-    {
-      "file": "docs/agents/triage-labels.md",
-      "sha256": "5451fe7b21e6e6b5950bfb23d82fb76210ebcce270f0ef5a832a2453a6055f75"
-    },
-    {
-      "file": "docs/agents/ureca-coverage.md",
-      "sha256": "516b2438d39d24460df81cff42026be7b939fabaa13830df8c7f0e85d2e69a8a"
-    },
-    {
-      "file": "docs/agents/workflow.md",
-      "sha256": "a1ccfec34163f7cb5224dfddfbada469d752b948e461ee9a4d310645710f1959"
-    },
-    {
       "file": "docs/audit-2026-09-22/ACCEPTANCE_CHECKLIST.md",
       "sha256": "006df4776ef531a37ec14b0639284966a776dccb4981452cbbc64188e989b359"
     },
@@ -860,6 +768,10 @@
     {
       "file": "docs/audit-2026-09-22/visualisation_backlog.csv",
       "sha256": "ff62df1ecd9e0ed289eb13aa3ff80adb0b86a42d17a027f6806da208c02f724e"
+    },
+    {
+      "file": "docs/learning-and-account-behavior.md",
+      "sha256": "65cf3fbc6f39865f89e9c5f1c6e31da78e8320b55a9bedee4b29ccc5d3337557"
     },
     {
       "file": "docs/overhaul-plan.json",
@@ -996,6 +908,10 @@
     {
       "file": "docs/source-coverage.md",
       "sha256": "f14a836e1efa0308127b3ef73ba25b5177cdff877a3244bb17679c9999a2d418"
+    },
+    {
+      "file": "docs/source-reconciliation.md",
+      "sha256": "516b2438d39d24460df81cff42026be7b939fabaa13830df8c7f0e85d2e69a8a"
     },
     {
       "file": "drizzle.config.ts",
@@ -1271,11 +1187,11 @@
     },
     {
       "file": "package-lock.json",
-      "sha256": "c16e9d4b052cc76dbf45334cae5bd23e0a745fea436fb2f6955f702e78f63b55"
+      "sha256": "3087461fc8f10fdba48b0089b9e9f20e1ef018547324925036ceaf2d7d713b63"
     },
     {
       "file": "package.json",
-      "sha256": "9d560f96626840f0180e9efd39910fa00b5cddd0438ccaad5d2635a137f0a39c"
+      "sha256": "5b723cb3e93e328f4e260322559f724dcfa681745ccdf98dd88ec64ee35463ad"
     },
     {
       "file": "playwright.config.ts",
@@ -1348,6 +1264,10 @@
     {
       "file": "scripts/build-verified.sh",
       "sha256": "2ae5329ac860076070c9217a43106a15cb5ecf907a0f7baeb9ef903f76b53c68"
+    },
+    {
+      "file": "scripts/check-secrets.sh",
+      "sha256": "4ba47044ecb0f728cdebe5249ccad9470423c30c2426003615b0c91073be998b"
     },
     {
       "file": "scripts/formal/argument-evidence.mjs",
