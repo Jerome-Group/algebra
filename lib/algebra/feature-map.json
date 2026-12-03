@@ -1187,11 +1187,11 @@
     },
     {
       "file": "package-lock.json",
-      "sha256": "c16e9d4b052cc76dbf45334cae5bd23e0a745fea436fb2f6955f702e78f63b55"
+      "sha256": "3087461fc8f10fdba48b0089b9e9f20e1ef018547324925036ceaf2d7d713b63"
     },
     {
       "file": "package.json",
-      "sha256": "791382acd836f25940455168cb51808d72be1ac9ec1bf853f9f3d4563fdd1e90"
+      "sha256": "5b723cb3e93e328f4e260322559f724dcfa681745ccdf98dd88ec64ee35463ad"
     },
     {
       "file": "playwright.config.ts",
